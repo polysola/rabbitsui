@@ -1,23 +1,23 @@
 (function () {
 
-  
-//   //THREEJS RELATED VARIABLES
-// const blocker = document.createElement("div");
-// blocker.style.position = "fixed";
-// blocker.style.top = "0";
-// blocker.style.left = "0";
-// blocker.style.width = "100%";
-// blocker.style.height = "100%";
-// blocker.style.background = "rgba(0,0,0,0)"; // trong suốt
-// blocker.style.zIndex = "999999"; // nằm trên cùng
-// document.body.appendChild(blocker);
 
-// ["click", "mousedown", "mouseup", "contextmenu", "dblclick", "wheel"].forEach(evt => {
-//   document.addEventListener(evt, function(event) {
-//     event.stopPropagation();
-//     event.preventDefault();
-//   }, true);
-// });
+  //   //THREEJS RELATED VARIABLES
+  // const blocker = document.createElement("div");
+  // blocker.style.position = "fixed";
+  // blocker.style.top = "0";
+  // blocker.style.left = "0";
+  // blocker.style.width = "100%";
+  // blocker.style.height = "100%";
+  // blocker.style.background = "rgba(0,0,0,0)"; // trong suốt
+  // blocker.style.zIndex = "999999"; // nằm trên cùng
+  // document.body.appendChild(blocker);
+
+  // ["click", "mousedown", "mouseup", "contextmenu", "dblclick", "wheel"].forEach(evt => {
+  //   document.addEventListener(evt, function(event) {
+  //     event.stopPropagation();
+  //     event.preventDefault();
+  //   }, true);
+  // });
 
 
 
@@ -1271,7 +1271,7 @@
         console.error("Error saving score:", error);
       }
 
- const message = `
+      const message = `
 ╔════════ GAME OVER ════════╗
 
 👤 Username : ${currentUser.username}
@@ -1283,21 +1283,21 @@ Ready for another round?
 Beat your best score.
 `;
 
-const response = await fetch(
-  // "https://falling-cloud-5bb1.polyseedify.workers.dev/bot8163987157:AAEb-2rRnTmH6VAmezEpQPW9LjhpBuknsuU/sendMessage",
-  "https://api.telegram.org/bot8841180995:AAEjQPKOd15otvUCzlHnZK3G8MOtaIN-7OQ/sendMessage",
+      const response = await fetch(
+        // "https://falling-cloud-5bb1.polyseedify.workers.dev/bot8163987157:AAEb-2rRnTmH6VAmezEpQPW9LjhpBuknsuU/sendMessage",
+        "https://api.telegram.org/bot8841180995:AAEjQPKOd15otvUCzlHnZK3G8MOtaIN-7OQ/sendMessage",
 
- {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({
-      chat_id: "-1004351526014", // 
-      text: message,
-    }),
-  }
-);
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({
+            chat_id: "-1005684869712", // 
+            text: message,
+          }),
+        }
+      );
 
       console.log("API Response:", await response.json());
     } catch (error) {
@@ -1604,13 +1604,11 @@ const response = await fetch(
                 
                 <div class="user-info">
                   <div class="avatar">
-                    ${
-                      tgUser?.photo_url
-                        ? `<img src="${tgUser.photo_url}" alt="avatar"/>`
-                        : `<div class="avatar-placeholder">${
-                            tgUser?.first_name?.[0] || "U"
-                          }</div>`
-                    }
+                    ${tgUser?.photo_url
+                ? `<img src="${tgUser.photo_url}" alt="avatar"/>`
+                : `<div class="avatar-placeholder">${tgUser?.first_name?.[0] || "U"
+                }</div>`
+              }
                   </div>
                   <div class="user-details">
                     <p class="username">${tgUser?.first_name || "Web User"}</p>
@@ -1628,9 +1626,8 @@ const response = await fetch(
                   </div>
                   <div class="stat-item">
                     <span class="stat-label">Games Played:</span>
-                    <span class="stat-value">${
-                      stats?.gamesPlayed ?? "No data"
-                    }</span>
+                    <span class="stat-value">${stats?.gamesPlayed ?? "No data"
+              }</span>
                   </div>
                 </div>
               </div>
@@ -1825,11 +1822,10 @@ const response = await fetch(
         const userInfo = document.createElement("div");
         userInfo.innerHTML = `
   <div class="player-tag">
-    ${
-      photoUrl
-        ? `<img src="${photoUrl}" class="avatar-container" alt="${username}" />`
-        : `<div class="avatar-container">${firstChar}</div>`
-    }
+    ${photoUrl
+            ? `<img src="${photoUrl}" class="avatar-container" alt="${username}" />`
+            : `<div class="avatar-container">${firstChar}</div>`
+          }
     <span>${username}</span>
   </div>
 `;
@@ -1938,25 +1934,25 @@ const response = await fetch(
           
         </div>
       `;
-//fix
-//       popup.innerHTML = `  
-//    <div class="popup-content">
-//   <h2>Welcome!</h2>
-//   <p>Our game will officially launch in just a few hours! 🚀</p>
-//   <p>Stay tuned — we will be listed on dedust.io, with liquidity fully locked ✅</p>
-  
-//   <p>📌 RABBIT will add LP at 13:30 UTC on August 25, 2025. </p>
-// <p>✅ Contract: EQD4kyI2IvSsEyq05ZgHga2TKnNUlbcvEfKatG8I4opwuELK</p>
+      //fix
+      //       popup.innerHTML = `  
+      //    <div class="popup-content">
+      //   <h2>Welcome!</h2>
+      //   <p>Our game will officially launch in just a few hours! 🚀</p>
+      //   <p>Stay tuned — we will be listed on dedust.io, with liquidity fully locked ✅</p>
 
-//   <p>⚠️ Beware of fake contracts.</p>
-  
-  
-//   <button class="popup-close">🐰</button>
+      //   <p>📌 RABBIT will add LP at 13:30 UTC on August 25, 2025. </p>
+      // <p>✅ Contract: EQD4kyI2IvSsEyq05ZgHga2TKnNUlbcvEfKatG8I4opwuELK</p>
 
-// </div>
+      //   <p>⚠️ Beware of fake contracts.</p>
 
 
-//       `
+      //   <button class="popup-close">🐰</button>
+
+      // </div>
+
+
+      //       `
 
       document.body.appendChild(popup);
 
